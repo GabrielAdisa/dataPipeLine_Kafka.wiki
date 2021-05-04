@@ -22,3 +22,8 @@
 
 ![Details of clickstream topic](https://github.com/GabrielAdisa/dataPipeLine_Kafka/blob/main/images/clickstream_topic.png)
 
+###
+### Similarly, a screenshot of the clickstream_user topic is shown below:
+
+
+
