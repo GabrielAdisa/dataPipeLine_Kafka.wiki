@@ -3,12 +3,12 @@
 
 Follow the Kafka tutorial https://docs.confluent.io/platform/current/quickstart/ce-docker-quickstart.html#step-3-install-a-ak-connector-and-generate-sample-data
 
-1. Create a github repository with a wiki
-2. Create your own use case
-   Either use the provided generators or create your own
-3. Present your business case : the problem you want to solve (10 points)
-4. Create 2 KTable and 2 KStream (explanations & queries & screen capture)  (20 points)
-5. Document all you did in the wiki
+1. Create a github repository with a wiki.
+2. Create your own use case.
+   Either use the provided generators or create your own.
+3. Present your business case : the problem you want to solve (10 points).
+4. Create 2 KTable and 2 KStream (explanations & queries & screen capture)  (20 points).
+5. Document all you did in the wiki.
 
 ##
 ## Solution
@@ -18,11 +18,17 @@ Follow the Kafka tutorial https://docs.confluent.io/platform/current/quickstart/
 I shall be looking at the clickstream and clickstream_users schemas rather than the ones specified (pageviews and users) in the quickstart tutorial provided above.
 The kafka topics for both schemas are created by following the illustration of this [create a kafka topic](https://docs.confluent.io/platform/current/quickstart/ce-docker-quickstart.html#step-2-create-ak-topics) link.
 
-### A screenshot of the topic is shown below:
+A screenshot of the topic is shown below:
 
 ![Details of clickstream topic](https://github.com/GabrielAdisa/dataPipeLine_Kafka/blob/main/images/clickstream_topic.png)
 
 ###
-### Similarly, a screenshot of the clickstream_user topic is shown below:
+Similarly, a screenshot of the clickstream_user topic is shown below:
 
 ![Details of clickstream_users topic](https://github.com/GabrielAdisa/dataPipeLine_Kafka/blob/main/images/clickstream_users_topic.png)
+
+In similar fashion, the appropriate generators are created for both topics by following the link provided in the question above.
+
+The settings for both data generators (datagen-clickstream and datagen-clickstream_users) are shown below:
+
+
