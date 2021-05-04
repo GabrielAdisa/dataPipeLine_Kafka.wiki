@@ -22,7 +22,7 @@ A screenshot of the topic is shown below:
 
 ![Details of clickstream topic](https://github.com/GabrielAdisa/dataPipeLine_Kafka/blob/main/images/clickstream_topic.png)
 
-###
+
 Similarly, a screenshot of the clickstream_user topic is shown below:
 
 ![Details of clickstream_users topic](https://github.com/GabrielAdisa/dataPipeLine_Kafka/blob/main/images/clickstream_users_topic.png)
@@ -34,3 +34,13 @@ The settings for both data generators (datagen-clickstream and datagen-clickstre
 ![datagen-clickstream screenshot](https://github.com/GabrielAdisa/dataPipeLine_Kafka/blob/main/images/datagen-clickstream.png)
 
 ![datagen-clickstream_users screenshot](https://github.com/GabrielAdisa/dataPipeLine_Kafka/blob/main/images/datagen-clickstream_users.png)
+
+
+### Present your business case : the problem you want to solve
+
+I want to find the details of users that have consumed the most data. This would help to ensure that High Value Customers (HVC) are identified and treated carefully and specially to avoid churn.
+
+I also want to identify cities with most data activity.
+
+
+### Create 2 KTable and 2 KStream (explanations & queries & screen capture)
