@@ -9,3 +9,7 @@
 ### present your business case : the problem you want to solve (10 points)
 ### create 2 KTable and 2 KStream (explanations & queries & screen capture)  (20 points)
 ### document all you did in the wiki
+
+
+## Solution
+
