@@ -20,5 +20,5 @@
 
 ### A screenshot of the topic is shown below:
 
-
+![Details of clickstream topic](/dataPipeLine_Kafka/clickstream.png)
 
