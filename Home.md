@@ -20,5 +20,6 @@
 
 ### A screenshot of the topic is shown below:
 
-![Details of clickstream topic](/dataPipeLine_Kafka/clickstream.png)
+![Details of clickstream topic]()
+[[https://github.com/GabrielAdisa/dataPipeLine_Kafka/clickstream.png|alt=octocat]]
 
