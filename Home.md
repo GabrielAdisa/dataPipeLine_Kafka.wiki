@@ -31,4 +31,6 @@ In similar fashion, the appropriate generators are created for both topics by fo
 
 The settings for both data generators (datagen-clickstream and datagen-clickstream_users) are shown below:
 
+![datagen-clickstream screenshot](https://github.com/GabrielAdisa/dataPipeLine_Kafka/blob/main/images/datagen-clickstream.png)
 
+![datagen-clickstream_users screenshot](https://github.com/GabrielAdisa/dataPipeLine_Kafka/blob/main/images/datagen-clickstream_users.png)
