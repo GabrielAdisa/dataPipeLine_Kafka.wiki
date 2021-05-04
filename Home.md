@@ -1,6 +1,5 @@
 # This wiki page contains the solution to the assignment stated below:
 
-### Follow the Kafka tutorial https://docs.confluent.io/platform/current/quickstart/ce-docker-quickstart.html#step-3-install-a-ak-connector-and-generate-sample-data
 
 ### Follow the Kafka tutorial https://docs.confluent.io/platform/current/quickstart/ce-docker-quickstart.html#step-3-install-a-ak-connector-and-generate-sample-data
 
