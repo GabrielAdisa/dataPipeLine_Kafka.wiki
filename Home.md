@@ -11,5 +11,14 @@
 ### document all you did in the wiki
 
 
-## Solution
+# Solution
+
+### **create your own use case**
+
+### I shall be looking at the clickstream and clickstream_users schemas rather than the ones specified (pageviews and users) in the quickstart tutorial provided above.
+### The kafka topics for both schemas are created by following the illustration of this [create a kafka topic](https://docs.confluent.io/platform/current/quickstart/ce-docker-quickstart.html#step-2-create-ak-topics) link.
+
+### A screenshot of the topic is shown below:
+
+
 
