@@ -115,3 +115,4 @@ The screenshot is also highlighted below:
 
 The screenshot of the topic generated with populated values is also shown below:
 
+![dubious_topic.png](https://github.com/GabrielAdisa/dataPipeLine_Kafka/blob/main/images/dubious_topic.png)
