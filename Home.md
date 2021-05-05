@@ -96,5 +96,8 @@ EMIT CHANGES;`
 
 The screenshot is also highlighted below:
 
+![highValueCustomer.png](https://github.com/GabrielAdisa/dataPipeLine_Kafka/blob/main/images/highValueCustomer.png)
+
+The screenshot of the topic generated with populated values is also shown below:
 
 
