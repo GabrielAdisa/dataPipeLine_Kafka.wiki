@@ -83,7 +83,7 @@ Below is the screenshot of the result.
 
 ![clickstream_stream.png](https://github.com/GabrielAdisa/dataPipeLine_Kafka/blob/main/images/clickstream_stream.png)
 
-To provide the answer to my first business case, I created a persistent query that sums the BYTES for each IP, USERID and REQUEST combination in a tumbling window of every hour (3600 second) when the sum is greater than 15,000. Because the procedure is grouping and summing, the result is now a table, rather than a stream. Results from this query are written to a Kafka topic called **HighValCustomer**.
+To provide the answer to my first business case, I created a persistent query that sums the BYTES for each IP, USERID and REQUEST combination in a tumbling window of every hour (3600 second) when the sum is greater than 15,000. Because the procedure is grouping and summing, the result is now a table, rather than a stream. Results from this query are written to a Kafka topic called **HIGHVALCUSTOMER**.
 
 The code is presented below:
 
