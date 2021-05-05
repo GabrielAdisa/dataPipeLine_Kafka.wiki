@@ -63,7 +63,7 @@ Below is the screenshot of the result.
 
 ![clickstream_users_table.png](https://github.com/GabrielAdisa/dataPipeLine_Kafka/blob/main/images/clickstream_users_table.png)
 
-While the CLICKSTREAM stream is created by running the code below on ***ksqlDB*
+While the CLICKSTREAM stream is created by running the code below on **ksqlDB**
 
 `CREATE STREAM CLICKSTREAM
    (IP VARCHAR, 
