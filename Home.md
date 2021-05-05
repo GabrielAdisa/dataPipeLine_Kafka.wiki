@@ -40,7 +40,7 @@ The settings for both data generators (datagen-clickstream and datagen-clickstre
 
 I want to find the details of users in the stream - CLICKSTREAM - that have consumed the most data. This would help to ensure that High Value Customers (HVC) are identified and treated carefully and specially to avoid churn.
 
-I also want to identify cities with most data activity.
+I also want to identify requests with their status activity.
 
 
 ### Create 2 KTable and 2 KStream (explanations & queries & screen capture)
