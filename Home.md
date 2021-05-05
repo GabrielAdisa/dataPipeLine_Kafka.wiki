@@ -100,4 +100,4 @@ The screenshot is also highlighted below:
 
 The screenshot of the topic generated with populated values is also shown below:
 
-
+![hvc_topic.png](https://github.com/GabrielAdisa/dataPipeLine_Kafka/blob/main/images/hvc_topic.png)
