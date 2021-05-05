@@ -81,3 +81,4 @@ WITH (KAFKA_TOPIC='CLICKSTREAM', VALUE_FORMAT='AVRO');`
 
 Below is the screenshot of the result.
 
+![clickstream_stream.png](https://github.com/GabrielAdisa/dataPipeLine_Kafka/blob/main/images/clickstream_stream.png)
