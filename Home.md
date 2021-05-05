@@ -108,3 +108,10 @@ To answer my second business case, I created a persistent query (as a stream) th
 AS SELECT IP,  USERID , REQUEST, STATUS, BYTES, AGENT FROM CLICKSTREAM 
 WHERE USERID < 0
 EMIT CHANGES;`
+
+The screenshot is also highlighted below:
+
+
+
+The screenshot of the topic generated with populated values is also shown below:
+
