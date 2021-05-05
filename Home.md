@@ -44,3 +44,38 @@ I also want to identify cities with most data activity.
 
 
 ### Create 2 KTable and 2 KStream (explanations & queries & screen capture)
+
+The CLICKSTREAM_USERS table and the CLICKSTREAM stream are both created using **ksqlDB**
+
+The code below is used for the table creation.
+
+`CREATE TABLE CLICKSTREAM_USERS
+   (USER_ID INT PRIMARY KEY, 
+   USERNAME VARCHAR,
+   REGISTERED_AT BIGINT,
+   FIRST_NAME VARCHAR,
+   LAST_NAME VARCHAR,
+   CITY VARCHAR,
+   LEVEL VARCHAR)
+WITH (KAFKA_TOPIC='CLICKSTREAM_USERS', VALUE_FORMAT='AVRO');`
+
+Below is the screenshot of the result.
+
+
+While the CLICKSTREAM stream is created by running the code below on ***ksqlDB*
+
+`CREATE STREAM CLICKSTREAM
+   (IP VARCHAR, 
+   USERID INT,
+   REMOTE_USER VARCHAR,
+   TIME VARCHAR,
+   _TIME BIGINT,
+   REQUEST VARCHAR,
+   STATUS VARCHAR,
+   BYTES VARCHAR,
+   REFERRER VARCHAR,
+   AGENT VARCHAR
+   )
+WITH (KAFKA_TOPIC='CLICKSTREAM', VALUE_FORMAT='AVRO');`
+
+Below is the screenshot of the result.
