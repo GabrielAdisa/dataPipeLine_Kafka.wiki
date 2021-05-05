@@ -40,7 +40,7 @@ The settings for both data generators (datagen-clickstream and datagen-clickstre
 
 I want to find the details of users in the stream - CLICKSTREAM - that have consumed the most data. This would help to ensure that High Value Customers (HVC) are identified and treated carefully and specially to avoid churn.
 
-I also want to identify requests made by invalid users (users with userid less than 0). This could help the organization trace fraudulent transactions.
+I also want to identify dubious transactions made by invalid users (users with userid less than 0). This could help the organization trace fraudulent transactions.
 
 
 ### Create 2 KTable and 2 KStream (explanations & queries & screen capture)
