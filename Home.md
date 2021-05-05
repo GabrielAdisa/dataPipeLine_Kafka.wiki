@@ -40,7 +40,7 @@ The settings for both data generators (datagen-clickstream and datagen-clickstre
 
 I want to find the details of users in the stream - CLICKSTREAM - that have consumed the most data. This would help to ensure that High Value Customers (HVC) are identified and treated carefully and specially to avoid churn.
 
-I also want to identify requests with their status activity.
+I also want to identify requests made by invalid users (users with userid less than 0). This could help the organization trace fraudulent transactions.
 
 
 ### Create 2 KTable and 2 KStream (explanations & queries & screen capture)
@@ -101,3 +101,10 @@ The screenshot is also highlighted below:
 The screenshot of the topic generated with populated values is also shown below:
 
 ![hvc_topic.png](https://github.com/GabrielAdisa/dataPipeLine_Kafka/blob/main/images/hvc_topic.png)
+
+To answer my second business case, I created a persistent query (as a stream) that filters the CLICKSTREAM stream for users with invalid userid. The results from this query are written to the Kafka **DUBIOUS_TRANSACTIONS** topic.
+
+`CREATE STREAM DUBIOUS_TRANSACTIONS
+AS SELECT IP,  USERID , REQUEST, STATUS, BYTES, AGENT FROM CLICKSTREAM 
+WHERE USERID < 0
+EMIT CHANGES;`
