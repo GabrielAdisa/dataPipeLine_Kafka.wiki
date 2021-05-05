@@ -38,7 +38,7 @@ The settings for both data generators (datagen-clickstream and datagen-clickstre
 
 ### Present your business case : the problem you want to solve
 
-I want to find the details of users that have consumed the most data. This would help to ensure that High Value Customers (HVC) are identified and treated carefully and specially to avoid churn.
+I want to find the details of users in the stream - CLICKSTREAM - that have consumed the most data. This would help to ensure that High Value Customers (HVC) are identified and treated carefully and specially to avoid churn.
 
 I also want to identify cities with most data activity.
 
@@ -82,3 +82,19 @@ WITH (KAFKA_TOPIC='CLICKSTREAM', VALUE_FORMAT='AVRO');`
 Below is the screenshot of the result.
 
 ![clickstream_stream.png](https://github.com/GabrielAdisa/dataPipeLine_Kafka/blob/main/images/clickstream_stream.png)
+
+To provide the answer to my first business case, I create a persistent query that sums the BYTES for each IP, USERID and REQUEST combination in a tumbling window of every hour (3600 second) when the sum is greater than 15,000. Because the procedure is grouping and summing, the result is now a table, rather than a stream. Results from this query are written to a Kafka topic called **HighValCustomer**.
+
+The code is presented below:
+
+`CREATE TABLE HighValCustomer
+AS SELECT  IP, USERID,  REQUEST,  SUM(cast(BYTES as INT)) AS TOTAL_DATA   FROM CLICKSTREAM
+WINDOW TUMBLING (size 3600 second)
+GROUP BY IP, USERID,  REQUEST
+having SUM(cast(BYTES as INT)) > 15000
+EMIT CHANGES;`
+
+The screenshot is also highlighted below:
+
+
+
