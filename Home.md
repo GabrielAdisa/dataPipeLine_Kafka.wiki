@@ -61,6 +61,7 @@ WITH (KAFKA_TOPIC='CLICKSTREAM_USERS', VALUE_FORMAT='AVRO');`
 
 Below is the screenshot of the result.
 
+![clickstream_users_table.png](https://github.com/GabrielAdisa/dataPipeLine_Kafka/blob/main/images/clickstream_users_table.png)
 
 While the CLICKSTREAM stream is created by running the code below on ***ksqlDB*
 
@@ -79,3 +80,4 @@ While the CLICKSTREAM stream is created by running the code below on ***ksqlDB*
 WITH (KAFKA_TOPIC='CLICKSTREAM', VALUE_FORMAT='AVRO');`
 
 Below is the screenshot of the result.
+
